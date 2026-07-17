@@ -182,4 +182,4 @@ allure generate allure-results --clean -o allure-report
 
 ### 🌐 View Live Results Online
 You can view the latest automated test execution results directly in the browser:
-👉 **[Click Here to View Live Allure Report](https://to-be-updated.com)**
+👉 **[Click Here to View Live Allure Report](https://ruby-leo.github.io/Automation-Testing-of-EdTech-Platform-Web-Application/)**
